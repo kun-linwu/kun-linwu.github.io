@@ -4,14 +4,18 @@
     - name: Full Name
       value: Kun-Lin Wu
     - name: Summary
-      value: A research scientist with a passion in using data to solve real-world problems. 5+ years of research experience specializing in quantum simulation and machine learning for material developments, including catalysts for carbon capture and battery materials. Collaborated with scientists from universities, national labs and energy companies. Experienced in teaching, presentations and scientific publications. Strived to contribute cutting-edge discoveries through data-driven innovations.
+      value: "Computational scientist with 6+ years of experience performing quantum chemistry simulation on high-performance
+              computing systems and architecting AI/ML strategies for scientific discovery. Directed deep learning models training
+              using foundation models and active learning strategies to accelerate physics-based simulations. Familiar with Python
+              programming, data analysis and data visualization for molecular research. Adept at unifying computational and
+              laboratory sciences discovery to collaborate with researchers across academia, national labs, and industry."
     - name: Languages
       value: Chinese, English
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD in Chemical Engineeering
+    - title: PhD in Chemical Engineering
       institution: University of California, Davis, USA
       year: 2025
       description:
