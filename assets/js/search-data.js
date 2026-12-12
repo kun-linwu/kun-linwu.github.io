@@ -386,7 +386,7 @@ ninja.data = [{
           title: 'Think Again',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/think_again/";
+              window.location.href = "/books/the_godfather/";
             },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
