@@ -5,7 +5,7 @@ permalink: /
 
 profile:
   align: right
-  image: profile.jpeg
+  image: Profile_removed_BKG.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>klwu1126@gmail.com</p>
