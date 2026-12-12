@@ -79,19 +79,22 @@
 - title: Technical Skills
   type: nested_list
   contents:
-    - title: Programming and Software
+    - title: Programming & Scientific Computing
       items:
-        - Python, Git/GitHub, Jupyter Notebook
-    - title: High Performance Computing (HPC)
+        - Python (NumPy, SciPy, Pandas), Git, Linux/Bash, Jupyter, MATLAB
+    - title: Scientific ML
       items:
-        - Shell script, parallel programming (MPI libraries)
-    - title: Machine learning
+        - PyTorch, scikit-learn, equivariant GNNs, MLIPs (MACE), active learning, uncertainty quantification
+    - title: Atomistic Modeling
       items:
-        - Scikit-learn, TensorFlow, PyTorch, MACE
-    - title: Scientific Computing
+        - DFT, AIMD, VASP, Quantum ESPRESSO, LAMMPS, ASE, Pymatgen, RDKit, VMD
+    - title: HPC & GPU Tools
       items:
-        - Density Functional Theory (DFT) Calculations (VASP, Quantum ESPRESSO)
-
+        - SLURM, MPI, CUDA, GPU-accelerated computing
+    - title: Experimental
+      items:
+        - Protein engineering, Molecular Biology, Mass Spectrometry, Rheometry
+        
 - title: Other Interests
   type: list
   contents:
