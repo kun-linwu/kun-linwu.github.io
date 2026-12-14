@@ -26,7 +26,7 @@ status: reading
 - Biases:
     - Confirmation bias: Seeing what we expect to see.
     - Desirability bias: Seeing what we want to see.
-- Activiely open-mind: searching reasons what we might go wrong and revise our views based on what we learned 
+- Activiely open-mind: searching reasons what we might go wrong and revise our views based on what we learned. 
 - "Evolve our beliefs"
 - Scientific thinking: humility > pride, doubt > certain, curiosity > closure.
 
