@@ -16,3 +16,13 @@ released: 2021
 status: reading
 ---
 
+
+- You have to rethink your goal in job and your role in life.
+- A hallmark of wisdom is knowing when to abandom some of your most treasured tools and some of the most cherished part of your identity.
+- Progress is impossible without change.
+- We often favor feeling over being right.
+- Confirmation bias: Seeing what we expect to see.
+- Desirability bias: Seeing what we want to see.
+- Activiely open-mind: searching reasons what we might go wrong and revise our views based on what we learned 
+- "Evolve our beliefs"
+- Scientific thinking: humility > pride, doubt > certain, curiosity > closure.
