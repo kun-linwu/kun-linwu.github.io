@@ -26,9 +26,15 @@ status: reading
 - Biases:
     - Confirmation bias: Seeing what we expect to see.
     - Desirability bias: Seeing what we want to see.
-- Activiely open-mind: searching reasons what we might go wrong and revise our views based on what we learned. 
-- "Evolve our beliefs"
+- **Activiely open-mind**: searching reasons what we might go wrong and revise our views based on what we learned. 
+- **Evolve our beliefs**
 - Scientific thinking: humility > pride, doubt > certain, curiosity > closure.
+- Two syndromes:
+    - Armchair quarterback syndrome: confident > competence.
+    - Imposter syndrome: confident < competence.
+- What we want to attain is **confident humility**: having faith in our capability while appreciating that we may not have the right solution or even be addressing the right problem.
+    - Humility means from the earth in Latin roots.
+- Great thinkers don't harbor doubts because they are imposters.
 
 ## Interpersonal Rethinking
 
