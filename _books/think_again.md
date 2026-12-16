@@ -35,6 +35,16 @@ status: reading
 - What we want to attain is **confident humility**: having faith in our capability while appreciating that we may not have the right solution or even be addressing the right problem.
     - Humility means from the earth in Latin roots.
 - Great thinkers don't harbor doubts because they are imposters.
+- One enjoys discovering that one was wrong, because it means he is now less wrong than before.
+- Being wrong is the only way I feel sure that I've learned something.
+- When people felt detached from their past selves, they became less depressed over the course of the year.
+- When they define themselves by values rather than opinions, they buy themselves the flexibility to update their practices in light of new evidence.
+- Laughing at ourselves reminds us that although we might take our decisions seriously, we don;t have to take ourselves too seriously.
+- People who are right a lot listen a lot, and they change their mind a lot.
+- Taking responsibility is taking your power back.
+- The clearest sign of intellectual chemistry isn't agreeing with someone. It's enjoying your disagreements with them.
+- When I argue with someone, it's not a display of disrespect, its a sign of respect.
+- We're more likely to have a good fight if we argue about **how**.
 
 ## Interpersonal Rethinking
 
